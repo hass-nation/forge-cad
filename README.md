@@ -24,6 +24,13 @@ npm run build
 - Engineering checks are deterministic and inspectable.
 - A browser can provide an immediate CAD-like feedback loop and fabrication export.
 
+## Project plan
+
+- [Master project plan](docs/PROJECT_PLAN.md) — product, architecture, 12-month roadmap, validation, business model, risks, and six-week backlog
+- [Architecture decisions](docs/ARCHITECTURE.md) — geometry, design graph, AI boundary, analysis, and deployment choices
+- [Milestone roadmap](docs/ROADMAP.md) — M0 through production v1
+- [Execution epics](../../issues) — milestone tracking and exit gates
+
 ## Current engineering model
 
 The solver estimates material volume and applies an infill correction, calculates cantilever bending stress per arm using a 2.5× dynamic load case, derives a material-specific safety factor, and estimates maximum arm deflection with Euler–Bernoulli beam theory.
