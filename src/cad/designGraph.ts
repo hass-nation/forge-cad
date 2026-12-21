@@ -14,6 +14,7 @@ export const mm = (value: number): Length => ({ value, unit: 'mm' })
 export const deg = (value: number): Angle => ({ value, unit: 'deg' })
 
 export type Vec3 = readonly [Length, Length, Length]
+export type AngleVec3 = readonly [Angle, Angle, Angle]
 
 type NodeBase = {
   id: string
@@ -40,7 +41,7 @@ export type TransformNode = NodeBase & {
   type: 'transform'
   input: string
   translation: Vec3
-  rotation: Vec3
+  rotation: AngleVec3
 }
 
 export type BooleanNode = NodeBase & {
