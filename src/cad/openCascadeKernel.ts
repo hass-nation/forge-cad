@@ -1,8 +1,8 @@
 import initOpenCascade from 'opencascade.js'
 import type { CadKernel, KernelBoolean } from './evaluateDesignGraph'
 
-type NativeShape = { delete(): void }
 type OpenCascade = Awaited<ReturnType<typeof initOpenCascade>>
+type NativeShape = ReturnType<InstanceType<OpenCascade['BRepPrimAPI_MakeBox_2']>['Shape']>
 
 /**
  * Thin, deliberately allow-listed OpenCascade adapter.
